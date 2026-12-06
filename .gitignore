@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Generated runtime data & large model binaries
+data/
+artifacts_vn_8models/
+.ipynb_checkpoints/
